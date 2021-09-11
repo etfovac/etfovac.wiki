@@ -1,0 +1,1 @@
+[etfovac](https://github.com/etfovac/etfovac) is maintained by [Nikola Jovanovic](https://github.com/etfovac).
